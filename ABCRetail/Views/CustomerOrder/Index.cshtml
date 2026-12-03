@@ -1,0 +1,40 @@
+﻿@model List<ABCRetail.Models.Order>
+
+@{
+    ViewData["Title"] = "My Orders";
+}
+
+<h2 class="mb-4 text-center">📦 My Orders</h2>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info text-center">
+        You have no orders yet. <a asp-controller="Catalogue" asp-action="Index">Shop now</a>.
+    </div>
+}
+else
+{
+    <table class="table table-bordered table-hover">
+        <thead class="table-light">
+            <tr>
+                <th>Order ID</th>
+                <th>Date</th>
+                <th>Total</th>
+                <th>Delivery Address</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var order in Model)
+            {
+                <tr>
+                    <td>@order.RowKey</td>
+                    <td>@order.CreatedAt.ToLocalTime().ToString("yyyy-MM-dd HH:mm")</td>
+                    <td>R @order.Total.ToString("0.00")</td>
+                    <td>@order.DeliveryAddress</td>
+                    <td>@order.OrderStatus</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

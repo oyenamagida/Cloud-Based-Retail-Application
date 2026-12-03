@@ -1,0 +1,33 @@
+﻿@{
+    ViewData["Title"] = "Welcome to ABCRetail";
+}
+
+<div class="container mt-5">
+    <div class="jumbotron text-center bg-light p-5 rounded shadow-sm">
+        <h1 class="display-4 mb-3">Welcome to ABCRetail!</h1>
+        <p class="lead mb-4">
+            Discover our wide range of products and enjoy a seamless shopping experience.
+        </p>
+        <a asp-controller="Catalogue" asp-action="Index" class="btn btn-primary btn-lg">
+            Browse Catalogue
+        </a>
+    </div>
+
+    <div class="row mt-5">
+        <div class="col-md-4 text-center">
+            <i class="bi bi-box-seam display-3 mb-3"></i>
+            <h5>Quality Products</h5>
+            <p>Only the best products curated for your needs.</p>
+        </div>
+        <div class="col-md-4 text-center">
+            <i class="bi bi-truck display-3 mb-3"></i>
+            <h5>Fast Delivery</h5>
+            <p>Get your items delivered to your doorstep quickly.</p>
+        </div>
+        <div class="col-md-4 text-center">
+            <i class="bi bi-shield-check display-3 mb-3"></i>
+            <h5>Secure Payments</h5>
+            <p>Shop with confidence with our secure payment options.</p>
+        </div>
+    </div>
+</div>

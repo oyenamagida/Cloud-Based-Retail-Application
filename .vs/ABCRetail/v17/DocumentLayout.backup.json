@@ -1,0 +1,704 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\views\\customerorder\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\views\\customerorder\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\controllers\\customerordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\controllers\\customerordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\views\\order\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\views\\order\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\pages\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\pages\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\views\\catalogue\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\views\\catalogue\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\controllers\\cataloguecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\controllers\\cataloguecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\views\\cart\\thankyou.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\views\\cart\\thankyou.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\services\\azuretableservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\services\\azuretableservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\controllers\\queuecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\controllers\\queuecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\views\\catalogue\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\views\\catalogue\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\controllers\\blobcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\controllers\\blobcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\services\\azureblobservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\services\\azureblobservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\services\\azurequeueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\services\\azurequeueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\areas\\identity\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\areas\\identity\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\services\\sessionextentions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\services\\sessionextentions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\data\\migrations\\20251030074431_addfullnametousers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\data\\migrations\\20251030074431_addfullnametousers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|c:\\users\\lab_services_student\\source\\repos\\abcretail\\abcretail\\data\\migrations\\20251030073505_onlineshopping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{757B256B-9CC0-4043-8775-7DB3435F3275}|ABCRetail\\ABCRetail.csproj|solutionrelative:abcretail\\data\\migrations\\20251030073505_onlineshopping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "ABCRetail\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "ABCRetail\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAUwEMAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T07:23:18.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AzureTableService.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Services\\AzureTableService.cs",
+              "RelativeDocumentMoniker": "ABCRetail\\Services\\AzureTableService.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Services\\AzureTableService.cs",
+              "RelativeToolTip": "ABCRetail\\Services\\AzureTableService.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAQwFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:41:40.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ThankYou.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Views\\Cart\\ThankYou.cshtml",
+              "RelativeDocumentMoniker": "ABCRetail\\Views\\Cart\\ThankYou.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Views\\Cart\\ThankYou.cshtml",
+              "RelativeToolTip": "ABCRetail\\Views\\Cart\\ThankYou.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T07:23:38.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "ABCRetail\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "ABCRetail\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T07:05:27.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CatalogueController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Controllers\\CatalogueController.cs",
+              "RelativeDocumentMoniker": "ABCRetail\\Controllers\\CatalogueController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Controllers\\CatalogueController.cs",
+              "RelativeToolTip": "ABCRetail\\Controllers\\CatalogueController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAgwBsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T06:55:25.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Views\\Order\\Index.cshtml",
+              "RelativeDocumentMoniker": "ABCRetail\\Views\\Order\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Views\\Order\\Index.cshtml",
+              "RelativeToolTip": "ABCRetail\\Views\\Order\\Index.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAUwB4AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T07:25:31.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Views\\Order\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ABCRetail\\Views\\Order\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Views\\Order\\Edit.cshtml",
+              "RelativeToolTip": "ABCRetail\\Views\\Order\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T06:58:50.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ABCRetail\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ABCRetail\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAUwCIAAACEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T06:22:28.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Program.cs",
+              "RelativeDocumentMoniker": "ABCRetail\\Program.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Program.cs",
+              "RelativeToolTip": "ABCRetail\\Program.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAvwHwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:30:39.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "ABCRetail\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Models\\CartItem.cs",
+              "RelativeToolTip": "ABCRetail\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:43:43.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "ABCRetail\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Controllers\\CartController.cs",
+              "RelativeToolTip": "ABCRetail\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAcwKcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T07:04:34.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CustomerOrderController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Controllers\\CustomerOrderController.cs",
+              "RelativeDocumentMoniker": "ABCRetail\\Controllers\\CustomerOrderController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Controllers\\CustomerOrderController.cs",
+              "RelativeToolTip": "ABCRetail\\Controllers\\CustomerOrderController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T08:46:12.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Views\\CustomerOrder\\Index.cshtml",
+              "RelativeDocumentMoniker": "ABCRetail\\Views\\CustomerOrder\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Views\\CustomerOrder\\Index.cshtml",
+              "RelativeToolTip": "ABCRetail\\Views\\CustomerOrder\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T08:51:35.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "ABCRetail\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Models\\Order.cs",
+              "RelativeToolTip": "ABCRetail\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:44:15.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Pages\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "ABCRetail\\Pages\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Pages\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "ABCRetail\\Pages\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T08:11:46.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "QueueController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Controllers\\QueueController.cs",
+              "RelativeDocumentMoniker": "ABCRetail\\Controllers\\QueueController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Controllers\\QueueController.cs",
+              "RelativeToolTip": "ABCRetail\\Controllers\\QueueController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:56:15.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Views\\Catalogue\\Details.cshtml",
+              "RelativeDocumentMoniker": "ABCRetail\\Views\\Catalogue\\Details.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Views\\Catalogue\\Details.cshtml",
+              "RelativeToolTip": "ABCRetail\\Views\\Catalogue\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T07:18:41.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\appsettings.json",
+              "RelativeDocumentMoniker": "ABCRetail\\appsettings.json",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\appsettings.json",
+              "RelativeToolTip": "ABCRetail\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-29T05:46:53.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ABCRetail\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Models\\Product.cs",
+              "RelativeToolTip": "ABCRetail\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:43:55.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "ABCRetail\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "ABCRetail\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAUwC4AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T07:31:40.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ABCRetail\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ABCRetail\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAvwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:56:04.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ABCRetail\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ABCRetail\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAUwBwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T05:45:31.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "ABCRetail\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "ABCRetail\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T08:14:40.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "ABCRetail\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "ABCRetail\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:55:33.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "ABCRetail\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Models\\OrderItem.cs",
+              "RelativeToolTip": "ABCRetail\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:43:51.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ABCRetail\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "ABCRetail\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAUwCkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T07:30:57.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "ABCRetail\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "ABCRetail\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAApwHwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T07:12:53.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Views\\Catalogue\\Index.cshtml",
+              "RelativeDocumentMoniker": "ABCRetail\\Views\\Catalogue\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Views\\Catalogue\\Index.cshtml",
+              "RelativeToolTip": "ABCRetail\\Views\\Catalogue\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAACKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T07:18:28.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "BlobController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Controllers\\BlobController.cs",
+              "RelativeDocumentMoniker": "ABCRetail\\Controllers\\BlobController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Controllers\\BlobController.cs",
+              "RelativeToolTip": "ABCRetail\\Controllers\\BlobController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:55:11.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "ABCRetail\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Pages\\Index.cshtml",
+              "RelativeToolTip": "ABCRetail\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T07:21:35.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "ABCRetail\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "ABCRetail\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAUwBwAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T07:30:05.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AzureBlobService.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Services\\AzureBlobService.cs",
+              "RelativeDocumentMoniker": "ABCRetail\\Services\\AzureBlobService.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Services\\AzureBlobService.cs",
+              "RelativeToolTip": "ABCRetail\\Services\\AzureBlobService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:44:43.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AzureQueueService.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Services\\AzureQueueService.cs",
+              "RelativeDocumentMoniker": "ABCRetail\\Services\\AzureQueueService.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Services\\AzureQueueService.cs",
+              "RelativeToolTip": "ABCRetail\\Services\\AzureQueueService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:44:49.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "ABCRetail\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "ABCRetail\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T07:56:57.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Logout.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeDocumentMoniker": "ABCRetail\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeToolTip": "ABCRetail\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T08:25:33.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "ABCRetail\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "ABCRetail\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T08:26:12.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ABCRetail\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ABCRetail\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:30:29.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "ABCRetail\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "ABCRetail\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:43:34.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "SessionExtentions.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Services\\SessionExtentions.cs",
+              "RelativeDocumentMoniker": "ABCRetail\\Services\\SessionExtentions.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Services\\SessionExtentions.cs",
+              "RelativeToolTip": "ABCRetail\\Services\\SessionExtentions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:45:02.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "20251030074431_AddFullNameToUsers.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Data\\Migrations\\20251030074431_AddFullNameToUsers.cs",
+              "RelativeDocumentMoniker": "ABCRetail\\Data\\Migrations\\20251030074431_AddFullNameToUsers.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Data\\Migrations\\20251030074431_AddFullNameToUsers.cs",
+              "RelativeToolTip": "ABCRetail\\Data\\Migrations\\20251030074431_AddFullNameToUsers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T07:44:31.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "20251030073505_OnlineShopping.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Data\\Migrations\\20251030073505_OnlineShopping.cs",
+              "RelativeDocumentMoniker": "ABCRetail\\Data\\Migrations\\20251030073505_OnlineShopping.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\Data\\Migrations\\20251030073505_OnlineShopping.cs",
+              "RelativeToolTip": "ABCRetail\\Data\\Migrations\\20251030073505_OnlineShopping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T07:35:05.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "ABCRetail\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\ABCRetail\\ABCRetail\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "ABCRetail\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-10-30T07:09:22.897Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+﻿@model List<ABCRetail.Models.CartItem>
+
+@{
+    ViewData["Title"] = "Your Shopping Cart";
+}
+
+<h2 class="mb-4 text-center">🛒 Your Cart</h2>
+
+@if (Model == null || !Model.Any())
+{
+    <div class="alert alert-info text-center">
+        Your cart is empty. <a asp-controller="Catalogue" asp-action="Index">Browse products</a>.
+    </div>
+}
+else
+{
+    <form method="post" class="container">
+        @Html.AntiForgeryToken()
+
+        <table class="table table-bordered table-hover">
+            <thead class="table-light">
+                <tr>
+                    <th>Product</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Subtotal</th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@item.Title</td>
+                        <td class="price">R @item.Price.ToString("0.00")</td>
+                        <td>
+                            <input type="number" name="Quantities[@item.ProductId]" value="@item.Quantity" min="1" class="form-control quantity" style="width:70px;" />
+                        </td>
+                        <td class="subtotal">R @(item.Price* item.Quantity)</td>
+                        <td>
+                            <button type="submit" name="removeId" value="@item.ProductId" formaction="/Cart/Remove" class="btn btn-danger btn-sm">
+                                Remove
+                            </button>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+        <div class="text-end mb-4">
+            <h4>Total: <strong id="cartTotal">R @ViewBag.Total.ToString("0.00")</strong></h4>
+        </div>
+
+        <script>
+            const updateTotal = () => {
+                let total = 0;
+                document.querySelectorAll('tbody tr').forEach(row => {
+                    const price = parseFloat(row.querySelector('.price').textContent.replace('R', '').trim());
+                    const qty = parseInt(row.querySelector('.quantity').value);
+                    const subtotalCell = row.querySelector('.subtotal');
+                    const subtotal = price * qty;
+                    subtotalCell.textContent = 'R ' + subtotal.toFixed(2);
+                    total += subtotal;
+                });
+                document.getElementById('cartTotal').textContent = 'R ' + total.toFixed(2);
+            }
+
+            document.querySelectorAll('.quantity').forEach(input => {
+                input.addEventListener('input', updateTotal);
+            });
+        </script>
+
+        <hr />
+
+        <h4>Checkout Details</h4>
+        <div class="mb-3">
+            <label class="form-label">Delivery Address</label>
+            <input type="text" name="deliveryAddress" class="form-control" placeholder="Your address" required />
+        </div>
+
+        <div class="d-flex justify-content-between">
+            <!-- Checkout posts to Checkout action -->
+            <button type="submit" formaction="/Cart/Checkout" class="btn btn-success">Checkout</button>
+
+            <!-- Clear posts to Clear action -->
+            <button type="submit" formaction="/Cart/Clear" class="btn btn-outline-danger">Clear Cart</button>
+        </div>
+    </form>
+   
+}
